@@ -1,4 +1,3 @@
-// console.log('am i working');
 /*-------------------------------- Constants --------------------------------*/
 const winningCombos = [
   [0, 1, 2],
@@ -101,9 +100,7 @@ const switchPlayerTurn = () => {
 }
 
 const handleClick = (evt) => {
-  console.log('i have been clicked');
   const sqrIdx = evt.target.id;
-  console.log('sqrIdx', sqrIdx);
   const squareIsFull = board[sqrIdx] !== '';
   if (squareIsFull || winner) {
     return;
@@ -117,7 +114,6 @@ const handleClick = (evt) => {
 }
 
 const init = () => {
-  console.log('am I working');
   board = ['', '', '', '', '', '', '', '', ''];
   turn = 'X';
   winner = false;
